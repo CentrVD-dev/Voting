@@ -20,6 +20,7 @@ namespace Centrvd.VotingModule.Server.VotingTaskBlocks
         {
           var report = Centrvd.VotingModule.Reports.GetVotingResultsReport();
           report.Entity = _obj;
+          report.ExportFormat = ReportExportFormat.Pdf;
           
           var simpleDocument = Sungero.Docflow.SimpleDocuments.Create();
           

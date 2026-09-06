@@ -34,8 +34,7 @@
     {
       "NameGuid": "9a5e5a5e-691e-4615-a314-42b5000057a2",
       "Name": "TaskId",
-      "InternalDataTypeName": "System.Int64",
-      "IsSimpleDataType": true
+      "InternalDataTypeName": "System.Int64"
     },
     {
       "NameGuid": "6adad5a2-c782-4890-9752-fac05fec2ab5",

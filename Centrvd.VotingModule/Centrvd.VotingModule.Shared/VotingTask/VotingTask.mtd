@@ -214,9 +214,9 @@
   "OperationsClass": "",
   "Overridden": [
     "CanBeSearch",
-    "UseSchemeFromSettings",
+    "HideFromNavigationEditorCreationArea",
     "IsVisible",
-    "HideFromNavigationEditorCreationArea"
+    "UseSchemeFromSettings"
   ],
   "Properties": [
     {

@@ -91,9 +91,9 @@
   "LookupMode": "Popup",
   "OperationsClass": "",
   "Overridden": [
-    "IsStatusEnabled",
-    "HideFromNavigationEditorCreationArea",
     "HideFromCreationArea",
+    "HideFromNavigationEditorCreationArea",
+    "IsStatusEnabled",
     "LookupMode"
   ],
   "Properties": [
@@ -103,9 +103,9 @@
       "Name": "Status",
       "IsAncestorMetadata": true,
       "Overridden": [
+        "CanBeSearch",
         "IsShowedInList",
-        "IsVisibility",
-        "CanBeSearch"
+        "IsVisibility"
       ]
     },
     {

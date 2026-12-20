@@ -145,9 +145,9 @@
   "ListViewUuid": "815688fc-0504-48a0-b168-7581db3f8285",
   "OperationsClass": "",
   "Overridden": [
-    "IsStatusEnabled",
     "HideFromCreationArea",
-    "HideFromNavigationEditorCreationArea"
+    "HideFromNavigationEditorCreationArea",
+    "IsStatusEnabled"
   ],
   "Properties": [
     {
@@ -156,9 +156,9 @@
       "Name": "Status",
       "IsAncestorMetadata": true,
       "Overridden": [
+        "CanBeSearch",
         "IsShowedInList",
-        "IsVisibility",
-        "CanBeSearch"
+        "IsVisibility"
       ]
     },
     {

@@ -33,9 +33,11 @@
   "IsolatedNamespace": "Centrvd.VotingSolution.Isolated",
   "IsVisible": false,
   "OrderedSpecialFolders": [],
+  "OverrideSuffix": "Centrvd",
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Centrvd.VotingSolution",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Centrvd.VotingSolution.Server",
   "ServerNamespace": "Centrvd.VotingSolution.Server",
   "SharedAssemblyName": "Centrvd.VotingSolution.Shared",
@@ -46,7 +48,7 @@
   "Versions": [
     {
       "Type": "SolutionMetadata",
-      "Number": 12
+      "Number": 13
     },
     {
       "Type": "ModuleMetadata",

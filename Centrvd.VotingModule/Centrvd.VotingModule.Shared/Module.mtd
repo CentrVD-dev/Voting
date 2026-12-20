@@ -130,6 +130,7 @@
   "PublicStructures": [],
   "ResourceInterfaceAssemblyName": "Sungero.Domain.Interfaces",
   "ResourceInterfaceNamespace": "Centrvd.VotingModule",
+  "ResourcesKeys": [],
   "ServerAssemblyName": "Centrvd.VotingModule.Server",
   "ServerNamespace": "Centrvd.VotingModule.Server",
   "SharedAssemblyName": "Centrvd.VotingModule.Shared",
